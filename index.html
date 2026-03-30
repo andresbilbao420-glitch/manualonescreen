@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte OneScreen</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="grid-overlay"></div>
+
+<main class="container">
+
+  <header class="header">
+    <h1 class="main-title">
+      Gestión de la <span>Tecnología de la Información</span>
+    </h1>
+    <p class="subtitle">Pantalla Interactiva OneScreen</p>
+  </header>
+
+  <nav class="nav-buttons" aria-label="Menú de navegación">
+    <button class="nav-btn" data-section="instalacion" aria-label="Ver módulo de instalación">Instalación</button>
+    <button class="nav-btn" data-section="conectividad" aria-label="Ver módulo de conectividad">Conectividad</button>
+    <button class="nav-btn" data-section="aplicaciones" aria-label="Ver módulo de aplicaciones">Aplicaciones</button>
+  </nav>
+
+  <section id="content-area" class="content-area" aria-live="polite">
+    <div class="welcome-msg">
+      <img src="assets/inicio.png" class="welcome-img" alt="Pantalla interactiva OneScreen">
+      <h2>Sistema Interactivo</h2>
+      <p>Selecciona un módulo para iniciar tu capacitación.</p>
+    </div>
+  </section>
+
+</main>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+  <img id="lightbox-img" alt="Vista ampliada">
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
